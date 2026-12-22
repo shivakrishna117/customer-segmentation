@@ -1,0 +1,5 @@
+Segment,customers,median_recency_days,median_orders,median_spend_gbp,median_aov_gbp,total_revenue_gbp,avg_return_rate,pct_uk,pct_customers,pct_revenue,recommended_action
+Champions,1182,16.0,13.0,4905.0,366.0,12517347.0,0.029,90.4,20.2,73.3,"Reward & retain: loyalty tier, early access to new ranges, account manager for top wholesalers. Ask for referrals/reviews."
+Potential Loyalists,1246,24.0,3.0,720.0,255.0,1048419.0,0.02,90.7,21.3,6.1,"Grow frequency: second-order incentive, replenishment reminders, cross-sell bundles based on what they bought."
+At Risk,1455,184.0,4.0,1455.0,321.0,2878426.0,0.036,90.1,24.9,16.9,"Win back before they churn: personalised 'we miss you' offer, survey on why they slowed down, prioritise before Q4."
+Lost / Hibernating,1969,401.0,1.0,276.0,200.0,624376.0,0.03,92.6,33.6,3.7,Low-cost reactivation only: include in seasonal (Nov) campaigns; suppress from expensive channels if no response.

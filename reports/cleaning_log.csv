@@ -1,0 +1,7 @@
+step,rows,rows_removed
+Raw rows,1067371,0
+After dropping missing Customer ID,824364,243007
+After dropping duplicates,797885,26479
+After removing cancellations,779495,18390
+After removing postage/fees/adjustments,776637,2858
+After keeping Quantity>0 and Price>0,776577,60
