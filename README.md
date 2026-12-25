@@ -89,7 +89,7 @@ customer-segmentation/
 ## How to run
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/shivakrishna117/customer-segmentation.git
 cd customer-segmentation
 pip install -r requirements.txt
 
